@@ -12,7 +12,7 @@ Script that allows DETPIC32 scripts to be used on [Windows Subsystem for Linux](
 ## Support
 Contact pedro.teix@ua.pt if you find any bugs.
 
-## Download
+## Download - Download Links Soon 
 | Version         | Date          | Changes|
 | :-------------: |:-------------:| :-------------|
 | 4.0             | 23 March 2018 | Script now exits if `pcompile` or `ldpic32` fails<br>Small fixes on help and first usage help.<br>Major code refactoring.|
