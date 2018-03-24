@@ -18,8 +18,8 @@ Contact pedro.teix@ua.pt if you find any bugs.
 | 4.0             | 23 March 2018 | Script now exits if `pcompile` or `ldpic32` fails<br>Small fixes on help and first usage help.<br>Major code refactoring.|
 | 3.1             | 13 March 2018 | Added `-clean` option. |
 | 3.0             | 03 March 2018 | Added file verification.<br>Added `-w`, `-rw` options.<br>Small fixes on help.<br>Added support to multiple files. |
-| 2.0             | - 2018 | TBA |
-| 1.0             | - 2018 | Initial release.|
+| 2.0             | 22 February 2018 | Added `-r` (run HEX file) option.<br>Fixes on Help.|
+| 1.0             | 20 February 2018 | Initial release.|
 
 ## First Usage Help
 If it's the first time you use the script, follow these steps:
