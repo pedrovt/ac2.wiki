@@ -15,14 +15,11 @@ Contact pedro.teix@ua.pt if you find any bugs.
 ## Download 
 | Version         | Date          | Changes|
 | :-------------: |:-------------:| :-------------|
-| 4.0             | 23 March 2018 | Script now exits if `pcompile` or `ldpic32` fails<br>Small fixes on help and first usage help.<br>Major code refactoring.|
-| 3.1             | 13 March 2018 | Added `-clean` option. |
-| 3.0             | 03 March 2018 | Added file verification.<br>Added `-w`, `-rw` options.<br>Small fixes on help.<br>Added support to multiple files. |
+| [4.0](https://github.com/pedrovt/ac2/raw/master/Run%20PIC32/runpic32_v4.0)             | 23 March 2018 | Script now exits if `pcompile` or `ldpic32` fails<br>Small fixes on help and first usage help.<br>Major code refactoring.|
+| [3.0.1](https://github.com/pedrovt/ac2/raw/master/Run%20PIC32/runpic32_v3.0.1)             | 13 March 2018 | Added `-clean` option. |
+| 3.0            | 03 March 2018 | Added file verification.<br>Added `-w`, `-rw` options.<br>Small fixes on help.<br>Added support to multiple files. |
 | 2.0             | 22 February 2018 | Added `-r` (run HEX file) option.<br>Fixes on Help.|
 | 1.0             | 20 February 2018 | Initial release.|
-
-Download Links Soon 
-
 
 ## First Usage Help
 If it's the first time you use the script, follow these steps:
