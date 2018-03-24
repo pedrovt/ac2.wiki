@@ -26,7 +26,7 @@ Download Links Soon
 
 ## First Usage Help
 If it's the first time you use the script, follow these steps:
-1. Install DETPIC32 Tools, if they are not already installed.
+1. Install [DETPIC32 Tools](http://sweet.ua.pt/jla/Sw/pic32-64.tgz) ([how to install](http://sweet.ua.pt/jla/Sw/readme.txt)), if they are not already installed.
 
 2. Connect DETPIC32 to the computer.
 
