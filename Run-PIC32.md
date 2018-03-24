@@ -15,7 +15,7 @@ Contact pedro.teix@ua.pt if you find any bugs.
 ## Download 
 | Version         | Date          | Changes|
 | :-------------: |:-------------:| :-------------|
-| [4.0](https://github.com/pedrovt/ac2/raw/master/Run%20PIC32/runpic32_v4_0)             | 23 March 2018 | Script now exits if `pcompile` or `ldpic32` fails<br>Small fixes on help and first usage help.<br>Major code refactoring.|
+| [4.0](https://github.com/pedrovt/ac2/raw/master/Run%20PIC32/runpic32_v4_0)             | 23 March 2018 | Script now exits if `pcompile` or `ldpic32` fails.<br>Small fixes on help and first usage help.<br>Major code refactoring.|
 | [3.1](https://github.com/pedrovt/ac2/raw/master/Run%20PIC32/runpic32_v3_1)             | 13 March 2018 | Added `-clean` option. |
 | 3.0            | 03 March 2018 | Added file verification.<br>Added `-w`, `-rw` options.<br>Small fixes on help.<br>Added support to multiple files. |
 | 2.0             | 22 February 2018 | Added `-r` (run HEX file) option.<br>Fixes on Help.|
@@ -91,7 +91,7 @@ runpic32 -w  progr1.c aux.c
 runpic32 -rw progr1.hex
 ```
 ### Important Notes:
-* The path to the file must include the `.s`, `.c` or `.hex` extension.
+* The path to the file must include the `.s` or `.c` extension.
 * Auxiliar files needed for compilation can be provided as arguments.
 The first file is the one which will be run on DETPIC32.
 * All options, excepting `-l`, only work on Bash on Windows.
