@@ -5,4 +5,7 @@
     - [Download](https://github.com/pedrovt/ac2/wiki/Run-PIC32#download)
     - [First Usage Help](https://github.com/pedrovt/ac2/wiki/Run-PIC32#first-usage-help)
     - [Help](https://github.com/pedrovt/ac2/wiki/Run-PIC32#help)
+        - [Available Options](https://github.com/pedrovt/ac2/wiki/Run-PIC32#available-options)
+        - [Examples](https://github.com/pedrovt/ac2/wiki/Run-PIC32#examples)
+        - [Important Notes](https://github.com/pedrovt/ac2/wiki/Run-PIC32#important-notes)     
     - [Exit Codes](https://github.com/pedrovt/ac2/wiki/Run-PIC32#exit-codes)
