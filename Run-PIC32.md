@@ -1,10 +1,10 @@
 ## Contents
-* About
-* Support
-* Download
-* First Usage Help
-* Help
-* Exit Codes
+* [About](https://github.com/pedrovt/ac2/wiki/Run-PIC32#about)
+* [Support](https://github.com/pedrovt/ac2/wiki/Run-PIC32#support)
+* [Download](https://github.com/pedrovt/ac2/wiki/Run-PIC32#download)
+* [First Usage Help](https://github.com/pedrovt/ac2/wiki/Run-PIC32#first-usage-help)
+* [Help](https://github.com/pedrovt/ac2/wiki/Run-PIC32#help)
+* [Exit Codes](https://github.com/pedrovt/ac2/wiki/Run-PIC32#exit-codes)
 
 ## About 
 Script that allows DETPIC32 scripts to be used on [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/install-win10).
@@ -20,7 +20,6 @@ Contact pedro.teix@ua.pt if you find any bugs.
 | 3.0             | 03 March 2018 | Added file verification.<br>Added `-w`, `-rw` options.<br>Small fixes on help.<br>Added support to multiple files. |
 | 2.0             | - 2018 | TBA |
 | 1.0             | - 2018 | Initial release.|
-| Beta            | - |    $1 |
 
 ## First Usage Help
 If it's the first time you use the script, follow these steps:
