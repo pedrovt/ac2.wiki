@@ -94,7 +94,7 @@ runpic32 -rw progr1.hex
 * The path to the file must include the `.s` or `.c` extension.
 * Auxiliar files needed for compilation can be provided as arguments.
 The first file is the one which will be run on DETPIC32.
-* All options, excepting `-l`, only work on Bash on Windows.
+* All options, except `-l`, only work on Bash on Windows.
 * If needed, `pcompile`, `ldpic32` and `pterm` can be run separately.
 * To use these commands on Bash on Windows:
     - pcompile : The usage of pcompile on Bash on Windows is similar to the Linux's usage.
