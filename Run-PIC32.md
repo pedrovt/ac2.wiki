@@ -52,7 +52,7 @@ On Bash for Windows, if the script is for example on the folder `C:\Users\Userna
 export PATH=$PATH:/mnt/c/Users/Username/Downloads
 ```
 
-6. Change the name of the file you downloaded to runpic32.
+6. Change the name of the version of the script you downloaded to `runpic32`.
 
 7. To run the script, you must use the Bash with administrative rights:
 
