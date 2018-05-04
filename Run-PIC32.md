@@ -7,7 +7,7 @@
 * [Exit Codes](https://github.com/pedrovt/ac2/wiki/Run-PIC32#exit-codes)
 
 ## About 
-Script that allows DETPIC32 scripts to be used on [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/install-win10).
+Script that greatly simplifies DETPIC32 usage on [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/install-win10).
 
 ## Support
 Contact pedro.teix@ua.pt if you find any bugs.
