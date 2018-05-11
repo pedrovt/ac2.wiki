@@ -15,7 +15,7 @@ Contact pedro.teix@ua.pt if you find any bugs.
 ## Download 
 | Version         | Date          | Changes|
 | :-------------: |:-------------:| :-------------|
-| [4.5](https://github.com/pedrovt/ac2/raw/master/Run%20PIC32/runpic32_v4_5)             | May 11, 2018 | Added support for Terminal Emulator (`pterm`) configuration.<br>Small Bug Fixes.|
+| [4.5](https://github.com/pedrovt/ac2/raw/master/Run%20PIC32/runpic32_v4_5)             | May 11, 2018 | Added support for Terminal Emulator (`pterm`) configuration (`-s` option).<br>Small Bug Fixes.|
 | [4.0](https://github.com/pedrovt/ac2/raw/master/Run%20PIC32/runpic32_v4_0)             | March 23, 2018 | Script now exits if `pcompile` or `ldpic32` fails.<br>Small fixes on help and first usage help.<br>Major code refactoring.|
 | [3.1](https://github.com/pedrovt/ac2/raw/master/Run%20PIC32/runpic32_v3_1)             | March 13, 2018 | Added `-clean` option. |
 | 3.0            | March 03, 2018 | Added file verification.<br>Added `-w`, `-rw` options.<br>Small fixes on help.<br>Added support to multiple files. |
