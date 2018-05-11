@@ -112,9 +112,10 @@ The first file is the one which will be run on DETPIC32.
 | Exit Code | Description |
 | :------------- |:-------------|
 | `0` | Run successfully|
-| `1` | Run successfully   : Showed help or first usage help|
-| `2` | Run successfully   : Clean option|
-| `10` | File Error        : At least one of the given files does not exist|
-| `11` | I/O Error         : The device was not found|
-| `12` | Compilation Error : The compilation was not successful|
-| `13` | Transfer Error    : The transfer to the device was not successful|
+| `1` | Run successfully: Showed help or first usage help.|
+| `2` | Run successfully: Clean option.|
+| `10` | File Error        : At least one of the given files does not exist.|
+| `11` | I/O Error         : The device was not found.|
+| `12` | Compilation Error : The compilation was not successful.|
+| `13` | Transfer Error    : The transfer to the device was not successful.|
+| `14` | Terminal Emulator Configuration Error: runpic32 -s not successful.|
