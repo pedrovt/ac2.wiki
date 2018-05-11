@@ -131,4 +131,4 @@ The first file is the one which will be run on DETPIC32.
 | `11` | I/O Error         : The device was not found.|
 | `12` | Compilation Error : The compilation was not successful.|
 | `13` | Transfer Error    : The transfer to the device was not successful.|
-| `14` | Terminal Emulator Configuration Error: runpic32 -s not successful.|
+| `14` | Terminal Emulator Configuration Error: `runpic32 -s` not successful.|
