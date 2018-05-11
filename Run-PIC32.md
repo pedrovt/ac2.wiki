@@ -15,7 +15,7 @@ Contact pedro.teix@ua.pt if you find any bugs.
 ## Download 
 | Version         | Date          | Changes|
 | :-------------: |:-------------:| :-------------|
-| [4.5 - Link working soon](https://github.com/pedrovt/ac2/raw/master/Run%20PIC32/runpic32_v4_5)             | May 11, 2018 | Added support for Terminal Emulator (`pterm`) configuration.<br>Small Bug Fixes.|
+| [4.5](https://github.com/pedrovt/ac2/raw/master/Run%20PIC32/runpic32_v4_5)             | May 11, 2018 | Added support for Terminal Emulator (`pterm`) configuration.<br>Small Bug Fixes.|
 | [4.0](https://github.com/pedrovt/ac2/raw/master/Run%20PIC32/runpic32_v4_0)             | March 23, 2018 | Script now exits if `pcompile` or `ldpic32` fails.<br>Small fixes on help and first usage help.<br>Major code refactoring.|
 | [3.1](https://github.com/pedrovt/ac2/raw/master/Run%20PIC32/runpic32_v3_1)             | March 13, 2018 | Added `-clean` option. |
 | 3.0            | March 03, 2018 | Added file verification.<br>Added `-w`, `-rw` options.<br>Small fixes on help.<br>Added support to multiple files. |
@@ -75,7 +75,7 @@ Usage: `runpic32 [option] <main .s or .c file/.hex file> [auxiliar files]`
 | `runpic32 -w  <files>`   | Runs PIC32 program (.c/.s) located at the given path without opening `pterm`|
 | `runpic32 -r  <file>`    | Runs PIC32 program (.hex)  located at the given path|
 | `runpic32 -rw <file>`    | Runs PIC32 program (.hex)  located at the given path without opening `pterm`|
-| `runpic32 -s  <COM specs> <files>` | Runs PIC32 program (.c/.s) located at the given path.<br>COM Specs format is <baud_rate, parity, data_bits, stop_bits>|
+| `runpic32 -s  <COM specs> <files>` | Runs PIC32 program (.c/.s) located at the given path.<br>Please read [More About COM Specs](https://github.com/pedrovt/ac2/wiki/Run-PIC32#more-about-com-specs) section.|
 | `runpic32 -clean`        | Cleans all temporary files (.elf, .hex, .map, .o)|
 | `runpic32 -h`            | Shows help|
 | `runpic32 -first-use`    | Shows instructions if it's the first run of the script|
@@ -96,6 +96,19 @@ runpic32 -r progr1.hex
 runpic32 -w  progr1.c aux.c
 runpic32 -rw progr1.hex
 ```
+
+  * Compile and run a C Source File named prog1.c, which requires an auxiliary source file named aux.c,\n     and configure the terminal emulator with the COM Specs <115200, 'N', 8, 1>:
+```bash
+runpic32 -s 115200 'N' 8 1 progr1.c aux.c
+```
+
+### More About COM Specs:
+* COM Specs format is: <baud_rate, parity, data_bits, stop_bits> 
+* baud_rate is one of the following values: 600, 1200, 2400, 4800, 9600,\n     19200, 38400, 57600, 115200, 230400, 460800, 576000, 921600.
+* parity is one of following values: 'N' (none), 'E' (even), 'O' (odd).
+* data_bits is one of the following values: 7, 8.
+* stop_bits is one of the following values: 1, 2. 
+
 ### Important Notes:
 * The path to the file must include the `.s` or `.c` extension.
 * Auxiliar files needed for compilation can be provided as arguments.
