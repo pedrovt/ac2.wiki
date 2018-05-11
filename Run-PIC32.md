@@ -68,14 +68,17 @@ Without using `sudo -s` before running the script for the first time in the curr
 Usage: `runpic32 [option] <main .s or .c file/.hex file> [auxiliar files]`
 
 ### Available options:
-* `runpic32     <files>`   : Runs PIC32 program (.c/.s) located at the given path
-* `runpic32 -l  <files>`   : Runs PIC32 program (.c/.s) located at the given path (for Linux)
-* `runpic32 -w  <files>`   : Runs PIC32 program (.c/.s) located at the given path without opening pterm
-* `runpic32 -r  <file>`    : Runs PIC32 program (.hex)  located at the given path
-* `runpic32 -rw <file>`    : Runs PIC32 program (.hex)  located at the given path without opening pterm
-* `runpic32 -clean`        : Cleans all temporary files (.elf, .hex, .map, .o)
-* `runpic32 -h`            : Shows help
-* `runpic32 -first-use`    : Shows instructions if it's the first run of the script
+| Syntax | Description |
+| :------------- |:-------------|
+| `runpic32     <files>`  | Runs PIC32 program (.c/.s) located at the given path|
+| `runpic32 -l  <files>`   | Runs PIC32 program (.c/.s) located at the given path (for Linux)|
+| `runpic32 -w  <files>`   | Runs PIC32 program (.c/.s) located at the given path without opening `pterm`|
+| `runpic32 -r  <file>`    | Runs PIC32 program (.hex)  located at the given path|
+| `runpic32 -rw <file>`    | Runs PIC32 program (.hex)  located at the given path without opening `pterm`|
+| `runpic32 -s  <COM specs> <files>` | Runs PIC32 program (.c/.s) located at the given path.<br>COM Specs format is <baud_rate, parity, data_bits, stop_bits>|
+| `runpic32 -clean`        | Cleans all temporary files (.elf, .hex, .map, .o)|
+| `runpic32 -h`            | Shows help|
+| `runpic32 -first-use`    | Shows instructions if it's the first run of the script|
 
 ### Examples:
 * Compile and run a C Source File named prog1.c which requires an auxiliary source file named aux.c:
@@ -106,10 +109,12 @@ The first file is the one which will be run on DETPIC32.
     - To determine the [port number], please follow the steps available at runpic32 -first-use.
 
 ## Exit Codes
-* `0` : Run successfully
-* `1` : Run successfully   : Showed help or first usage help
-* `2` : Run successfully   : Clean option
-* `10` : File Error        : At least one of the given files does not exist
-* `11` : I/O Error         : The device was not found
-* `12` : Compilation Error : The compilation was not successful
-* `13` : Transfer Error    : The transfer to the device was not successful
+| Exit Code | Description |
+| :------------- |:-------------|
+| `0` | Run successfully|
+| `1` | Run successfully   : Showed help or first usage help|
+| `2` | Run successfully   : Clean option|
+| `10` | File Error        : At least one of the given files does not exist|
+| `11` | I/O Error         : The device was not found|
+| `12` | Compilation Error : The compilation was not successful|
+| `13` | Transfer Error    : The transfer to the device was not successful|
