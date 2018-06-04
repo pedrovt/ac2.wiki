@@ -7,5 +7,6 @@
     - [Help](https://github.com/pedrovt/ac2/wiki/Run-PIC32#help)
         - [Available Options](https://github.com/pedrovt/ac2/wiki/Run-PIC32#available-options)
         - [Examples](https://github.com/pedrovt/ac2/wiki/Run-PIC32#examples)
+        - [More About COM Specs](https://github.com/pedrovt/ac2/wiki/Run-PIC32#more-about-com-specs)
         - [Important Notes](https://github.com/pedrovt/ac2/wiki/Run-PIC32#important-notes)     
     - [Exit Codes](https://github.com/pedrovt/ac2/wiki/Run-PIC32#exit-codes)
