@@ -104,7 +104,7 @@ runpic32 -s 115200 'N' 8 1 progr1.c aux.c
 
 ### More About COM Specs:
 * COM Specs format is: <baud_rate, parity, data_bits, stop_bits> 
-* baud_rate is one of the following values: 600, 1200, 2400, 4800, 9600,\n     19200, 38400, 57600, 115200, 230400, 460800, 576000, 921600.
+* baud_rate is one of the following values: 600, 1200, 2400, 4800, 9600, 19200, 38400, 57600, 115200, 230400, 460800, 576000, 921600.
 * parity is one of following values: 'N' (none), 'E' (even), 'O' (odd).
 * data_bits is one of the following values: 7, 8.
 * stop_bits is one of the following values: 1, 2. 
